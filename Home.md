@@ -1,0 +1,1 @@
+Am făcut un simulator online pentru împrumuturi cu rambursare regresivă. Îl poți testa!
